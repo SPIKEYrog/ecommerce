@@ -1,0 +1,52 @@
+﻿[dotenv@17.2.4] injecting env (12) from .env -- tip: ΓÜÖ∩╕Å  override existing env vars with { override: true }
+Γ£à Connected to MongoDB
+node : (node:40048) 
+[MONGOOSE] Warning: 
+mongoose: Duplicate 
+schema index on 
+{"slug":1} for model 
+"Category". This is 
+often due to 
+declaring an index 
+using both "index: 
+true" and 
+"schema.index()". 
+Please remove the 
+duplicate index 
+definition.
+At line:1 char:1
++ node 
+utils/seedData.js > 
+seed_output.log 
+2>&1; Get-Content 
+-Path seed ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: ((node:4   
+ 0048) [M...dex d    
+efinition.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+(Use `node 
+--trace-warnings 
+...` to show where 
+the warning was 
+created)
+≡ƒùæ∩╕Å  Cleared existing data
+≡ƒæñ Users created
+≡ƒôé Categories created
+≡ƒôª 100 products created
+
+Γ£à Database seeded successfully!
+
+≡ƒôï Test Accounts:
+   Admin: admin@ecommerce.com / admin123
+   Seller: seller@ecommerce.com / seller123
+   User: user@ecommerce.com / user123
